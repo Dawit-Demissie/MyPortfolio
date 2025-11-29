@@ -111,6 +111,7 @@ ul {
   padding: 12px 35px;
   background: var(--skin-color);
   transition: all 0.3s ease;
+  cursor: pointer;
 }
 .btn:hover {
   transform: scale(1.05);
@@ -510,6 +511,8 @@ h3.my-profession {
   margin-bottom: 30px;
   flex: 0 0 33.33%;
   max-width: 33.33%;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  animation: fadeUp 3s ease forwards;
 }
 .service .service-item .service-item-inner {
   background: var(--bg-black-100);
@@ -521,6 +524,7 @@ h3.my-profession {
 }
 .service .service-item .service-item-inner:hover {
   box-shadow: 0 0 20px rgba(48, 46, 77, 0.15);
+  transform: translateY(-10px);
 }
 .service .service-item .service-item-inner .icon {
   height: 60px;
