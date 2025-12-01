@@ -391,15 +391,17 @@
                   </p>
                 </div>
               </div>
-              <div class="service-item">
+              <div class="service-item padd-15">
                 <div class="service-item-inner">
                   <div class="icon">
                     <i class="fa fa-search"></i>
                   </div>
-                  <h4>Web Design</h4>
+                  <h4>Graphic Design</h4>
                   <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Temporibus sed odio voluptates.
+                    Crafting visually stunning and effective designs for digital
+                    and print, including branding, illustrations, UI/UX layouts,
+                    and marketing materials that communicate your message
+                    creatively and clearly.
                   </p>
                 </div>
               </div>
@@ -426,35 +428,35 @@
               <div class="portfolio-item padd-15">
                 <div class="portfolio-item-inner shadow-dark">
                   <div class="portfolio-img">
-                    <img src="images/house1.jpg" alt="" />
+                    <img src="images/Sc.png" alt="" />
                   </div>
                 </div>
               </div>
               <div class="portfolio-item padd-15">
                 <div class="portfolio-item-inner shadow-dark">
                   <div class="portfolio-img">
-                    <img src="images/house1.jpg" alt="" />
+                    <img src="images/hrs.png" alt="" />
                   </div>
                 </div>
               </div>
               <div class="portfolio-item padd-15">
                 <div class="portfolio-item-inner shadow-dark">
                   <div class="portfolio-img">
-                    <img src="images/house4.jpg" class="img4" alt="" />
+                    <img src="images/port.png" class="img4" alt="" />
                   </div>
                 </div>
               </div>
               <div class="portfolio-item padd-15">
                 <div class="portfolio-item-inner shadow-dark">
                   <div class="portfolio-img">
-                    <img src="images/house5.jpg" alt="" />
+                    <img src="images/all.png" alt="" />
                   </div>
                 </div>
               </div>
               <div class="portfolio-item padd-15">
                 <div class="portfolio-item-inner shadow-dark">
                   <div class="portfolio-img">
-                    <img src="images/house1.jpg" alt="" />
+                    <img src="images/hr.png" alt="" />
                   </div>
                 </div>
               </div>
@@ -597,7 +599,7 @@
       </div>
     </div>
     <!-----Sytle Switcher End=====-->
-    <!---JS files-->.
+    <!---JS files----->
 
     <script>
       const toggler = document.querySelector(".nav-toggler");
@@ -630,13 +632,13 @@
         const doc = new jsPDF();
 
         let details = `
-Name: Dawit Demissie
-Email: @gmail.com
-Phone: +2519XXXXXXXX
-Skills: HTML, CSS, JavaScript, Node.js, UI/UX
-Location: Ethiopia
-Profile: Passionate web developer specializing in modern frontend design.
-  `;
+      Name: Dawit Demissie
+      Email: @gmail.com
+      Phone: +2519XXXXXXXX
+      Skills: HTML, CSS, JavaScript, Node.js, UI/UX
+      Location: Ethiopia
+      Profile: Passionate web developer specializing in modern frontend design.
+        `;
 
         doc.setFont("Helvetica", "normal");
         doc.setFontSize(12);
@@ -670,8 +672,7 @@ Profile: Passionate web developer specializing in modern frontend design.
 
             const data = await response.json();
             alert(data.message); // success message
-          } catch (error) {transition: transform 0.4s ease, box-shadow 0.4s ease;
-  animation: fadeUp 1s ease forwards;
+          } catch (error) {
             alert("Error sending message!");
           }
         });

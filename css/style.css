@@ -511,8 +511,10 @@ h3.my-profession {
   margin-bottom: 30px;
   flex: 0 0 33.33%;
   max-width: 33.33%;
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
-  animation: fadeUp 3s ease forwards;
+  opacity: 0;
+  transform: translateX(30px) translateY(30px) scale(0.8); /* start offset and smaller */
+  box-shadow: 0 0 0 rgba(48, 46, 77, 0.1);
+  animation: fadeMoveGrow 1s ease forwards;
 }
 .service .service-item .service-item-inner {
   background: var(--bg-black-100);
@@ -522,9 +524,17 @@ h3.my-profession {
   text-align: center;
   transition: all 0.3s ease;
 }
+@keyframes fadeMoveGrow {
+  to {
+    opacity: 1;
+    transform: translateX(0) translateY(0) scale(1); /* original position and size */
+    box-shadow: 0 0 0 rgba(48, 46, 77, 0.15); /* bigger shadow */
+  }
+}
 .service .service-item .service-item-inner:hover {
-  box-shadow: 0 0 20px rgba(48, 46, 77, 0.15);
-  transform: translateY(-10px);
+  transform: translateX(0) translateY(0) scale(1.05); /* slightly bigger on hover */
+  box-shadow: 0 15px 50px rgba(48, 46, 77, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
 }
 .service .service-item .service-item-inner .icon {
   height: 60px;
@@ -578,23 +588,37 @@ h3.my-profession {
   flex: 0 0 33.33%;
   max-width: 33.33%;
   margin-bottom: 30px;
+  opacity: 1;
+  transform: translateX(30px) translateY(30px) scale(0.8); /* start offset and smaller */
+  box-shadow: 0 0 0 rgba(48, 46, 77, 0.1);
+  animation: fadeMoveGrow 1s ease forwards;
 }
 .portfolio .portfolio-item-inner {
   overflow: hidden;
-  border-radius: 6px solid var(--bg-black-100);
+  border-radius: 1px solid var(--bg-black-100);
   cursor: pointer;
   border-radius: 10px;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+  padding: 30px 15px;
 }
 .portfolio .portfolio-item-inner .portfolio-img img {
   width: 100%;
   transition: all 0.3s ease;
   display: block;
+  height: 200px;
+  object-fit: cover;
 }
-.img4 {
+.portfolio .portfolio-item-inner:hover {
+  transform: translateX(0) translateY(0) scale(1.05); /* slightly bigger on hover */
+  box-shadow: 0 15px 50px rgba(48, 46, 77, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+/* .img4 {
   height: 180px;
   object-fit: cover;
   width: 50px;
-}
+} */
 /* contact */
 .contact-title {
   font-size: 28px;
