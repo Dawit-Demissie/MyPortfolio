@@ -731,6 +731,12 @@ h3.my-profession {
     display: none;
   }
 }
+body,
+html {
+  overflow-x: hidden;
+}
+
+
 @media (max-width: 767px) {
   .about .about-content .personal-info,
   .about .about-content .skill,
@@ -744,6 +750,10 @@ h3.my-profession {
   .contact .contact-form .col-6 {
     flex: 0 0 100%;
     max-width: 100%;
+  }
+  .aside {
+    border-right: none; /* remove desktop border */
+    border-bottom: 1px solid #ccc; /* mobile border */
   }
 }
 
